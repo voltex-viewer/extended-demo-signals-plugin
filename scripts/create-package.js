@@ -32,6 +32,8 @@ async function createPackage() {
     name: packageData.name,
     displayName: packageData.displayName,
     version: packageData.version,
+    description: packageData.description,
+    author: packageData.author,
     url: repoUrl
   };
   
